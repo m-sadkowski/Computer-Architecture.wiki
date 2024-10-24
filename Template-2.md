@@ -1,4 +1,5 @@
-`.model flat
+`
+.model flat
 extern _ExitProcess@4 : PROC
 extern _MessageBoxW@16 : PROC
 extern __write : PROC
@@ -106,4 +107,5 @@ public _main
         call _ExitProcess@4
     _main ENDP
 END
+
 `
